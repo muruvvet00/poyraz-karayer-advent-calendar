@@ -1,0 +1,48 @@
+body{
+    background: #f0efe9;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+h1{
+    margin-top: 30px;
+    color: #d10000;
+}   
+.calendar {
+    width: 90%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(6, 140px);
+    gap: 20px;
+    justify-content: center;
+}
+
+.box {
+    width: 3000px;
+    height: 6000px;
+    background: #d10000;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+    border-radius: 60px;
+    cursor: pointer;
+    transition: transform .3s;
+}
+
+.box:hover {
+    transform: scale(1.1);
+}
+.content img {
+    max-width: 100%;   /* kutunun %80’i kadar genişlik */
+    max-height: none;  /* kutunun yarısı kadar yükseklik */
+    object-fit: contain; /* resim oranını bozmadan sığdırır */
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+.open {
+    background: #fff;
+    color: #d10000;
+    border: 2px dashed #d10000;
+}
